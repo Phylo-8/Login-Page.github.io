@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #F5F0E8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 25px 0;
+}
+
+.main {
+    display: flex;
+    width: 850px;
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0px 10px 35px #00000020;
+}
+
+.left {
+    width: 40%;
+    background-color: #35251F;
+    color: #F5EBDD;
+    padding: 55px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.left p {
+    line-height: 1.7;
+    color: #D6C5B6;
+}
+
+.left h2 {
+    margin-top: 65px;
+    font-size: 25px;
+}
+
+.right {
+    width: 60%;
+    padding: 35px 45px;
+}
+
+.right h1 {
+    color: #35251F;
+    margin-bottom: 8px;
+}
+
+.sub {
+    color: #888;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    margin-top: 13px;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #35251F;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D9D1C8;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+textarea {
+    height: 75px;
+    resize: vertical;
+}
+
+input:focus, textarea:focus {
+    border-color: #8A6854;
+}
+
+.rules {
+    background-color: #F5F0E8;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 7px;
+    font-size: 12px;
+    line-height: 1.7;
+    color: #594638;
+}
+
+.rules p:first-child {
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 22px;
+    background-color: #35251F;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #765744;
+}
+
+#ans {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.login {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 13px;
+    color: #777;
+}
+
+.login a {
+    color: #704B38;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media(max-width: 700px) {
+    .main {
+        width: 92%;
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+    .left {
+        padding: 30px;
+    }
+
+    .left h2 {
+        margin-top: 25px;
+    }
+
+    .right {
+        padding: 30px;
+    }
+}
